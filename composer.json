@@ -1,0 +1,7 @@
+{
+    "name": "creators/tsuzuri",
+    "description": "綴り: ファイル入出力の自分用ライブラリ（CSV / TSV）。依存パッケージなし",
+    "type": "library",
+    "require": { "php": ">=8.1", "ext-mbstring": "*" },
+    "autoload": { "psr-4": { "Tsuzuri\\": "src/" } }
+}
